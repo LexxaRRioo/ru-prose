@@ -169,6 +169,24 @@ The author edits for substance as often as for style. These rules cover what a t
 - Honest numbers. Hours, prices and workload are realistic, never flattering to the offer.
 - A calculation shows where every number comes from, in plain notation: «2 млн», not «2e6».
 
+## Logic of the argument
+
+A paragraph that argues holds a claim and the reasons for it. Check the form of each such
+paragraph: whether the claim follows from the reasons. Whether the reasons are true is a matter
+for «Claims». When the `logika` skill (github.com/EvilFreelancer/logika) is installed, load its
+`SKILL.md` and `references/errors.md` and follow its «Правка» mode. Without it, check by hand:
+
+- The conclusion follows from the sentences before it. A premise the reader would dispute is
+  stated in the text, or the conclusion goes.
+- A term keeps one meaning through the paragraph. If «слой» starts as a schema and ends as a
+  disk, the paragraph proves nothing.
+- One case does not turn into a rule. A story from one project stays one project.
+- An «или ... или» lists every option the reader would think of, or says why the others are out.
+- «После» is not «потому что». A cause needs its mechanism in the text.
+
+Fix by weakening the claim or by stating the missing premise. Never add a fact of your own to
+save a conclusion: when the fix needs a fact only the author has, ask.
+
 ## Order of sections
 
 Each section picks up where the previous one stopped. When the first line of a section does not
@@ -350,11 +368,13 @@ Read once for each, in this order:
 6. Any sentence that only makes sense against an earlier draft.
 7. Claims: would an expert object? Is any thought compressed past what the reader can unpack? Is
    there a flattering number? Do the claim rules in `author/general.md` hold?
-8. Headings plus first and last sentence of each section: one line of thought, every transition
+8. Logic: in each paragraph that argues, does the claim follow from its reasons? Run the checks of
+   «Logic of the argument», with the `logika` skill when it is installed.
+9. Headings plus first and last sentence of each section: one line of thought, every transition
    bridged?
-9. Block order: one thought per paragraph, related blocks adjacent, context before detail, the
-   last block leading into the ending. After any move, check the link words and pronouns at the
-   seams.
-10. Grammar, last, on the final text: one sentence at a time, headings included. For each verb,
+10. Block order: one thought per paragraph, related blocks adjacent, context before detail, the
+    last block leading into the ending. After any move, check the link words and pronouns at the
+    seams.
+11. Grammar, last, on the final text: one sentence at a time, headings included. For each verb,
     does it govern its object correctly? For each adjective, participle and pronoun, does it agree
     with its noun? Any pair of words a native speaker would not put together?
