@@ -83,9 +83,13 @@ cannot tell which noun acts until the sentence is over.
 - До: «Позицию хранит сам консьюмер» -> После: «Сам консьюмер хранит позицию»
 - До (heading): «Почему шард выбирает Greenplum» -> После: «Почему Greenplum сам выбирает шард
   для каждой строки»
+- До: «Вечерний пик должен выдержать только приём событий» -> После: «Сервис приёма событий должен
+  справиться с вечерним пиком»
 
 Headings suffer most: they are read with no sentence before them. For any «noun verb noun», read
-the first noun as the subject; if the meaning changes, put the actor first.
+the first noun as the subject; if the meaning changes, put the actor first. The verb may be a modal
+with an infinitive («должен выдержать», «может закрыть»), and words like «только» or «обычно» may
+stand between the parts.
 
 **A place phrase in front is not a link.**
 
@@ -357,9 +361,12 @@ context around them prompts the reader to reparse.
 
 ## Self-check before handing text over
 
+Run it on every new or changed sentence, even when the edit is a single sentence. A grep covers
+only the word lists of item 4; every other item needs reading.
+
 Read once for each, in this order:
 
-1. Every heading and every «noun verb noun»: who acts? Is the actor first?
+1. Every heading and every «noun verb noun», modal verbs included: who acts? Is the actor first?
 2. Any sentence with more than three commas, dashes and colons.
 3. Each «не ..., а ...»: does the negated half carry information?
 4. Banned vocabulary from this file and `author/`, «просто», «именно», «ровно», dash count.
