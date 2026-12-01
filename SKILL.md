@@ -131,11 +131,7 @@ together. A separate thought gets its own sentence. Split a sentence carrying mo
 ideas. An in-sentence enumeration of four or more items becomes a bullet list. Two or more parallel parts (steps, tasks) go into a list.
 
 Vary sentence length. Two short simple sentences in a row about the same thing are a reason to
-join them, three in a row are an error:
-
-- До: «Расчёт знаком по уроку про объёмы. Здесь он нужен для другого. Берём худший случай и
-  сравниваем с границей.» -> После: «Расчёт знаком по уроку про объёмы, а здесь он нужен, чтобы
-  решить, спрашивать ли дальше: берём худший случай и сравниваем с границей.»
+join them, three in a row are an error.
 
 Telegraphic fragments are out: every sentence has a verb unless it is a list item.
 
@@ -250,10 +246,13 @@ Replace on sight, in any position (headings, body, captions, alt text):
 **One sentence template.** Generated Russian repeats one shape: subject + present-tense active
 verb + object, and fills a missing subject with the impersonal plural («выгружают», «задают»,
 «хранят»). Each sentence is correct; the distribution reads as non-native. The author's own text
-has about 4 verbs ending in -ут/-ют per 1000 words; generated drafts had 18. Never put a
-third-person plural verb in two neighbouring sentences. Pick the form by what the sentence is about:
+has about 4 verbs ending in -ут/-ют per 1000 words; generated drafts had 18. Three
+sentences in a row with a third-person plural verb are an error. Pick the form by what the sentence
+is about, starting from the first that fits:
 
-- a process or mechanism, actor unimportant -> -ся or a short participle:
+- the reader or the author and the reader act -> ты / вы / мы: «решается на блоке загрузки» ->
+  «решаем на блоке загрузки»
+- a process with no person in it -> -ся or a short participle:
   - До: «журнал, в который дописывают сообщения» -> После: «дописываются сообщения»
   - До: «Партицию выбирает хэш ключа» -> После: «Партиция выбирается по хэшу ключа»
   - До: «Подробно Iceberg разбирает урок 1.5» -> После: «разобран в уроке 1.5»
@@ -264,7 +263,7 @@ third-person plural verb in two neighbouring sentences. Pick the form by what th
 - a state -> находиться, быть, подходить: «Пока сообщения в retention» -> «Пока сообщения
   находятся в пределах retention»; «Так хранят текущее состояние» -> «Такой топик подходит для
   текущего состояния»
-- a noun instead of the verb: «данные выгружают в озеро» -> «нужна выгрузка в озеро»
+- a noun instead of the verb, when it stays concrete: «данные выгружают в озеро» -> «нужна выгрузка в озеро»
 
 "Actor first" applies when the actor is named. "Active verbs over bureaucratic passive" bans
 chains of «будет описана, показаны, проведено», not -ся verbs for a process.
@@ -320,14 +319,26 @@ exceptions.
 - До: «можно выйти и вернуться позже, ничего не потеряв» -> После: «можно выйти и вернуться позже»
 - До: «Она необратимо удаляет все ваши таблицы» -> После: «Она удаляет все ваши таблицы»
 
-**Hedging asides.** One instruction instead of a lecture about edge cases:
+**Hedging asides.** One instruction instead of a lecture about edge cases. An aside stays when it
+tells the reader what depends on the number: «20 или 50 тысяч, здесь важен порядок».
 
-- До: «порядок величины важнее точной цифры, данные периодически обновляются» -> После: (deleted)
-
-**Scene-setting openers.** Start with content, not an announcement that content is coming:
+**Scene-setting openers.** In written text, start with content, not an announcement that content is
+coming. Speaker notes may open with one spoken sentence about the topic:
 
 - До: «Прежде чем трогать данные - коротко о модели, на которой держится всё остальное.» ->
   После: (deleted; the text starts with the first fact)
+
+**Home-made metaphors as terms.** A figurative word nobody says in ordinary speech gives way to a
+description of the action:
+
+- До: «задать вопрос, который он открыл» -> После: «задавать вопросы в этом направлении»
+
+**Short word that has to be guessed.** The shorter word loses when the reader must work out what it
+stands for:
+
+- До: «от ответа зависит схема» -> После: «от ответа зависят основные архитектурные решения»
+- До: «Из слов в цифры» -> После: «Из размытых формулировок в требования»
+- До: «финансам нужен месяц» -> После: «финансам нужны данные за месяц»
 
 **Dense clever compression.** A packed abstraction unpacks into what it means for the reader:
 
@@ -372,14 +383,16 @@ context around them prompts the reader to reparse.
 Run it on every new or changed sentence, even when the edit is a single sentence. A grep covers
 only the word lists of item 4; every other item needs reading.
 
-Read once for each, in this order:
+Table cells, headers, list items and captions are text like any other: every item below applies to
+them. Read once for each, in this order:
 
 1. Every heading and every «noun verb noun», modal verbs included: who acts? Is the actor first?
 2. Any sentence where the subject is lost by the end or a clause nests in a clause; any chain of
    three short sentences about one thing.
 3. Each «не ..., а ...»: does the negated half carry information?
 4. Banned vocabulary from this file and `author/`, «просто», «именно», «ровно», dash count.
-   Every verb ending in -ут/-ют: is it the impersonal plural, or the second one in a row?
+   Every verb ending in -ут/-ют: is it the impersonal plural, or the third one in a row?
+   Every -ся verb: is there a person who acts?
 5. Last sentence of each paragraph: epigram? First sentence of the text: announcement?
 6. Any sentence that only makes sense against an earlier draft.
 7. Claims: would an expert object? Is any thought compressed past what the reader can unpack? Is

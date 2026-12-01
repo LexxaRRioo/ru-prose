@@ -1,7 +1,7 @@
 # Slides
 
 Two texts with different rules: what is on the slide, and what the speaker says (notes, video
-script). Speaker notes and scripts follow SKILL.md in full. Slide text follows SKILL.md except
+script). Speaker notes and scripts follow SKILL.md in full, and «Voice in notes» in `author/slides.md`. Slide text follows SKILL.md except
 where this file says otherwise.
 
 ## Slide text reads like speech, not like a label
@@ -13,6 +13,15 @@ slide text the way the speaker would say it, only shorter.
   - До: «события в raw постоянно» -> После: «события постоянно пишутся в raw»
   - До: «итог: решилось за пару дней» -> После: «проблема решилась за пару дней»
   - До: «Минус, часто решающий» -> После: «Минус, который часто решает исход секции»
+- Table cells and headers follow the same rules as bullets and sentences: a verb where an action is
+  meant, the actor first, no dropped word the reader has to restore:
+  - До: «отдел - таблицу поручений, финансы - выгрузку за месяц» -> После: «отдел увидит таблицу
+    поручений, финансы - выгрузку за месяц»
+  - До: «список открывает один отдел» -> После: «со списком работает один отдел»
+  - До: «Отменённое до отправки на торги сервис удаляет» -> После: «Сервис удаляет то, что отменили
+    до отправки на торги»
+  - До: «сколько таблиц забрать? что с ними потом?» -> После: «сколько таблиц нужно забрать? что с
+    ними потом происходит?»
 - One bullet may carry a cause and its effect joined by «поэтому»:
   - До: «Kafka доставляет хотя бы один раз → дубли: тест» -> После: «Kafka доставляет "at least
     once", поэтому нужен тест на дубли»
@@ -85,9 +94,9 @@ No tool enumerations or clarifying tails: «...в Hadoop, Greenplum и ClickHous
 
 ## Slide and notes together
 
-- Each fact appears once: either on the slide or in the notes. The notes never read the bullets
-  aloud; they add the reasoning, the example, the transition.
+- The notes walk through the slide: name the row or the item, then go on with the reason, the
+  example or the number behind it. They do not read the slide out in full.
 - A list the speaker reads aloud, or a bonus handed out at the end, does not appear on a slide
   before then.
 - The notes open with the link to the previous slide when there is one («Поэтому...», «А
-  теперь...»), not with an announcement of what the slide shows.
+  теперь...»).
