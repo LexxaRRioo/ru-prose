@@ -118,26 +118,34 @@ value: «в `trace` лежит причина».
 
 ## Sentence length
 
-More than three marks out of comma, dash and colon in one sentence means it holds two or three
-sentences' worth of clauses. Split it. A code span and a «...» title count as one name; a plain
-enumeration («офсет, партиция, ключ, время и значение») is one list. Those are the only exemptions.
+Read the sentence aloud. Split it when the subject is lost by the end, when a subordinate clause
+sits inside another subordinate clause, or when it holds more than three parts. The number of
+commas is not a criterion.
 
 - До: «Первую читает ваш исходный коннектор, третью - тот, который вы подняли в упражнении, а
   `..._pub2` не принадлежит никому.» -> После: «Первую читает ваш исходный коннектор, третью -
   тот, который вы подняли в упражнении. `..._pub2` не принадлежит никому.»
 
-Do not attach a second thought to a finished sentence with a деепричастный оборот; start a new
-sentence. Split any sentence carrying more than two ideas. An in-sentence enumeration of four or
-more items becomes a bullet list. Two or more parallel parts (steps, tasks) go into a list.
+A деепричастный оборот is fine when its action and the main verb share a subject and happen
+together. A separate thought gets its own sentence. Split a sentence carrying more than three
+ideas. An in-sentence enumeration of four or more items becomes a bullet list. Two or more parallel parts (steps, tasks) go into a list.
 
-Vary sentence length. Short sentences are fine; telegraphic fragments are not: every sentence has
-a verb unless it is a list item.
+Vary sentence length. Two short simple sentences in a row about the same thing are a reason to
+join them, three in a row are an error:
+
+- До: «Расчёт знаком по уроку про объёмы. Здесь он нужен для другого. Берём худший случай и
+  сравниваем с границей.» -> После: «Расчёт знаком по уроку про объёмы, а здесь он нужен, чтобы
+  решить, спрашивать ли дальше: берём худший случай и сравниваем с границей.»
+
+Telegraphic fragments are out: every sentence has a verb unless it is a list item.
 
 ## Linking and weight
 
 Text without links reads choppy and dry. Links go between sentences and clauses as words:
-«поэтому», «а», «но», «после чего», «прежде чем». They do not go in as nesting: among correct
-variants, the one with fewer words, commas and subordinate clauses wins.
+«поэтому», «а», «но», «после чего», «прежде чем». Keep linked thoughts (cause and effect, condition
+and conclusion, concession, purpose) in one sentence: «потому что», «поэтому», «если», «хотя»,
+«чтобы», «который». Separate sentences are for separate thoughts. Clauses follow one another and do
+not nest. Among correct variants, the one with fewer words wins only if it still shows the link.
 
 Cause first, then «поэтому», then the effect. A colon after a short verdict makes the reader work
 out the link:
@@ -367,7 +375,8 @@ only the word lists of item 4; every other item needs reading.
 Read once for each, in this order:
 
 1. Every heading and every «noun verb noun», modal verbs included: who acts? Is the actor first?
-2. Any sentence with more than three commas, dashes and colons.
+2. Any sentence where the subject is lost by the end or a clause nests in a clause; any chain of
+   three short sentences about one thing.
 3. Each «не ..., а ...»: does the negated half carry information?
 4. Banned vocabulary from this file and `author/`, «просто», «именно», «ровно», dash count.
    Every verb ending in -ут/-ют: is it the impersonal plural, or the second one in a row?
