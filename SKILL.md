@@ -33,6 +33,34 @@ Technical text about data engineering also loads `data-engineering.md` and
 This file and the medium files hold rules that work for any Russian text. `author/` holds one
 author's choices: address forms per project, typography, signature formatting, words they dislike.
 
+## Short text
+
+Headings, captions, table cells, list items and diagram labels are read alone, with no sentence
+around them. Write them all out as a plain list first: one per line, markup stripped, pulled from
+HTML, SVG, scripts and tables. Read each line as a viewer who sees only that line, and check it:
+
+1. **Who acts?** Find the actor of every verb, modal verbs included («должен выдержать»). Read the
+   first noun as the subject; if the meaning changes, put the actor first.
+   - «строки, которые уже лежат в таблице, читает снапшот» -> «снапшот читает строки, которые уже
+     лежат в таблице»
+   - «Отменённое до отправки на торги сервис удаляет» -> «Сервис удаляет то, что отменили до
+     отправки на торги»
+2. **Is every word clear without the slide?** No cut term, cut phrase or dropped verb. A heading
+   that needs the slide to make sense gets rewritten.
+   - «версия категории на день» -> «версия категории на закрытие дня»; «финансам нужен месяц» ->
+     «финансам нужны данные за месяц»
+   - «отдел - таблицу поручений» -> «отдел увидит таблицу поручений»
+   - «Обычный или инкрементальный» -> «Снапшот: обычный vs инкремент»
+3. **One name per thing.** Across the whole text a thing keeps one name and a word keeps one
+   meaning. A tool's term follows its documentation and is given in full at first use: «слот
+   репликации», then «слот». In one text «брокер» is the Kafka server or the trading company, not
+   both.
+4. **Time and certainty.** Tenses and time words agree inside the line. A risk that happens only
+   sometimes takes «может»: «коннектор показывает RUNNING, когда слот не двигается» -> «коннектор
+   может показывать RUNNING, когда слот не двигается».
+5. **One reading.** Modifiers do not pile onto one noun, no phrase can attach to the wrong word,
+   and two facts in one line get a link word.
+
 ## Drafting
 
 - Write Russian directly. Never draft in English for later translation: translation is the
@@ -42,7 +70,6 @@ author's choices: address forms per project, typography, signature formatting, w
   never saw, justifies why something was added, or emphasises a correction. Test each sentence:
   would it read the same in a from-scratch draft? If not, rewrite it as a plain statement.
   Corrections belong in the chat reply.
-- Apply these rules to every derived file too: slide HTML, bonus PDFs, scripts built from a plan.
 
 ## Voice
 
@@ -77,19 +104,12 @@ Inversion stays where the fronted word links the sentence to the previous one: �
 a verb was pulled forward for rhythm, put it back.
 
 **Actor at the end, object in front.** Russian marks both with the same form here, so the reader
-cannot tell which noun acts until the sentence is over.
+cannot tell which noun acts until the sentence is over. Check 1 of «Short text» applies to every
+sentence:
 
 - До: «файл закрывает таймер» -> После: «таймер закрывает файл раньше счётчика»
-- До: «Позицию хранит сам консьюмер» -> После: «Сам консьюмер хранит позицию»
-- До (heading): «Почему шард выбирает Greenplum» -> После: «Почему Greenplum сам выбирает шард
-  для каждой строки»
 - До: «Вечерний пик должен выдержать только приём событий» -> После: «Сервис приёма событий должен
   справиться с вечерним пиком»
-
-Headings suffer most: they are read with no sentence before them. For any «noun verb noun», read
-the first noun as the subject; if the meaning changes, put the actor first. The verb may be a modal
-with an infinitive («должен выдержать», «может закрыть»), and words like «только» or «обычно» may
-stand between the parts.
 
 **A place phrase in front is not a link.**
 
@@ -127,8 +147,8 @@ commas is not a criterion.
   тот, который вы подняли в упражнении. `..._pub2` не принадлежит никому.»
 
 A деепричастный оборот is fine when its action and the main verb share a subject and happen
-together. A separate thought gets its own sentence. Split a sentence carrying more than three
-ideas. An in-sentence enumeration of four or more items becomes a bullet list. Two or more parallel parts (steps, tasks) go into a list.
+together. A separate thought gets its own sentence. An in-sentence enumeration of four or more
+items becomes a bullet list. Two or more parallel parts (steps, tasks) go into a list.
 
 Vary sentence length. Two short simple sentences in a row about the same thing are a reason to
 join them, three in a row are an error.
@@ -154,9 +174,6 @@ A general rule comes before the case it explains.
 A preposition phrase is lighter than a bare case form when it names the means: «с помощью кнопки
 **Clear Dag Run**», «в виде копии с другим хешем» (not «копией с другим хешем»).
 
-A risk that is likely but not certain keeps its hedge, with the subject first: «Другие DAG в PROD
-тоже могут читать эту колонку».
-
 ## Claims
 
 The author edits for substance as often as for style. These rules cover what a text claims.
@@ -169,9 +186,14 @@ The author edits for substance as often as for style. These rules cover what a t
 - Unpack any compressed claim. If a sentence needs the author to ask «почему? объясни мысль», it
   is not done. A reference the reader cannot decode (a case name, a routing trick) is explained or
   cut.
-- Name what the reader gains, not an abstract verdict:
+- Name what the reader gains, not an abstract verdict or how the thing is built. A «почему X»
+  gives the reasons a team picks X, in words the reader already knows:
   - До: «Название инструмента без этой цепочки ответом не считается» -> После: «Расширить
     кругозор и перестать предлагать инструменты по привычке»
+  - До (почему Kafka): «топик `orders` читают загрузчик и сервис уведомлений» -> После: «уже есть
+    во многих командах, понятно как сопровождать, хорошо масштабируется»
+  - До: «Row-level deletes: position и equality delete-файлы» -> После: «UPDATE, DELETE и MERGE
+    без перезаписи партиций»
 - Neutral words for the reader's current setup: «привычный стек», never «старый стек».
 - A conclusion never undercuts the text's own thesis («можно оставить всё как было»).
 - Honest numbers. Hours, prices and workload are realistic, never flattering to the offer.
@@ -333,13 +355,6 @@ description of the action:
 
 - До: «задать вопрос, который он открыл» -> После: «задавать вопросы в этом направлении»
 
-**Short word that has to be guessed.** The shorter word loses when the reader must work out what it
-stands for:
-
-- До: «от ответа зависит схема» -> После: «от ответа зависят основные архитектурные решения»
-- До: «Из слов в цифры» -> После: «Из размытых формулировок в требования»
-- До: «финансам нужен месяц» -> После: «финансам нужны данные за месяц»
-
 **Dense clever compression.** A packed abstraction unpacks into what it means for the reader:
 
 - До: «только то, что появляется, когда серверов становится больше одного» -> После: «только то,
@@ -381,12 +396,10 @@ context around them prompts the reader to reparse.
 ## Self-check before handing text over
 
 Run it on every new or changed sentence, even when the edit is a single sentence. A grep covers
-only the word lists of item 4; every other item needs reading.
+only the word lists of item 4; every other item needs reading. Read once for each, in this order:
 
-Table cells, headers, list items and captions are text like any other: every item below applies to
-them. Read once for each, in this order:
-
-1. Every heading and every «noun verb noun», modal verbs included: who acts? Is the actor first?
+1. Short text: the list and the five checks of «Short text». Check 1 also runs on every
+   sentence.
 2. Any sentence where the subject is lost by the end or a clause nests in a clause; any chain of
    three short sentences about one thing.
 3. Each «не ..., а ...»: does the negated half carry information?

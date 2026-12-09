@@ -13,15 +13,6 @@ slide text the way the speaker would say it, only shorter.
   - До: «события в raw постоянно» -> После: «события постоянно пишутся в raw»
   - До: «итог: решилось за пару дней» -> После: «проблема решилась за пару дней»
   - До: «Минус, часто решающий» -> После: «Минус, который часто решает исход секции»
-- Table cells and headers follow the same rules as bullets and sentences: a verb where an action is
-  meant, the actor first, no dropped word the reader has to restore:
-  - До: «отдел - таблицу поручений, финансы - выгрузку за месяц» -> После: «отдел увидит таблицу
-    поручений, финансы - выгрузку за месяц»
-  - До: «список открывает один отдел» -> После: «со списком работает один отдел»
-  - До: «Отменённое до отправки на торги сервис удаляет» -> После: «Сервис удаляет то, что отменили
-    до отправки на торги»
-  - До: «сколько таблиц забрать? что с ними потом?» -> После: «сколько таблиц нужно забрать? что с
-    ними потом происходит?»
 - One bullet may carry a cause and its effect joined by «поэтому»:
   - До: «Kafka доставляет хотя бы один раз → дубли: тест» -> После: «Kafka доставляет "at least
     once", поэтому нужен тест на дубли»
@@ -68,9 +59,6 @@ No tool enumerations or clarifying tails: «...в Hadoop, Greenplum и ClickHous
 - Signpost the talk: an agenda slide that sets realistic expectations, and a divider slide at
   each section boundary.
 - A conclusion or "harsh truth" slide comes after the context it needs.
-- A slide about a technology lists what the audience gains, not its spec:
-  - До: «Row-level deletes: position и equality delete-файлы, sequence numbers» -> После:
-    «UPDATE, DELETE и MERGE без перезаписи партиций: CDC и upsert прямо в озеро»
 - A calculation is a table «что считаем | расчёт | итог» where each result feeds the next row.
   Plain notation: «2 млн», never «2e6», no fake terminal output.
 - No closing «Выводы» slide that repeats earlier slides; the last slide is the next action or the
