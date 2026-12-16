@@ -45,6 +45,8 @@ HTML, SVG, scripts and tables. Read each line as a viewer who sees only that lin
      лежат в таблице»
    - «Отменённое до отправки на торги сервис удаляет» -> «Сервис удаляет то, что отменили до
      отправки на торги»
+   When both nouns are names that do not decline, word order alone does not fix the direction: add
+   the preposition. «Kafka читает Flink» -> «Flink читает из Kafka».
 2. **Is every word clear without the slide?** No cut term, cut phrase or dropped verb. A heading
    that needs the slide to make sense gets rewritten.
    - «версия категории на день» -> «версия категории на закрытие дня»; «финансам нужен месяц» ->
@@ -260,7 +262,7 @@ Replace on sight, in any position (headings, body, captions, alt text):
 | «коннекция» | «подключение» |
 | «представляет собой» | plain verb or dash construction: «Лабораторный стенд - небольшой кусок реального стека» |
 | «молча», «молчит», «тихо», «тихий» for "without an explicit error" | name what is absent: «без явной ошибки», «`trace` пустой», «в логе ни одного сообщения», «ответ неполный, ошибки нет» |
-| «плата», «цена», «компромисс» for a trade-off | state both sides plainly: «`double` округляет до пятнадцати значащих цифр», «промежуточные версии строки не сохраняются» |
+| «плата», «цена», «компромисс», «чего стоит» for a trade-off or a cost | state both sides plainly: «`double` округляет до пятнадцати значащих цифр», «промежуточные версии строки не сохраняются» |
 | «в данной работе», «на данный момент» | «в этой работе», «здесь», «сейчас» |
 
 ## AI-slop patterns
