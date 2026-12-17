@@ -53,6 +53,12 @@ HTML, SVG, scripts and tables. Read each line as a viewer who sees only that lin
      «финансам нужны данные за месяц»
    - «отдел - таблицу поручений» -> «отдел увидит таблицу поручений»
    - «Обычный или инкрементальный» -> «Снапшот: обычный vs инкремент»
+   A light verb of role («ведёт», «владеет», «отвечает за», «обслуживает», «обеспечивает»,
+   «обрабатывает», «покрывает») often stands for English own, handle, serve or cover. Ask what the
+   subject does to the object with its hands, and put that verb in. This is a question, not a ban:
+   «ведёт проект» and «за витрину отвечает команда» are normal Russian and stay.
+   - «бэкенд плеера ведёт "продолжить просмотр"» -> «бэкенд плеера помнит, где зритель остановился»
+   - «кто ведёт правило» -> «кто меняет логику»
 3. **One name per thing.** Across the whole text a thing keeps one name and a word keeps one
    meaning. A tool's term follows its documentation and is given in full at first use: «слот
    репликации», then «слот». In one text «брокер» is the Kafka server or the trading company, not
@@ -68,6 +74,15 @@ HTML, SVG, scripts and tables. Read each line as a viewer who sees only that lin
 - Write Russian directly. Never draft in English for later translation: translation is the
   source of the calques these rules ban. Never use an English calque where a normal Russian
   word exists.
+- Short text comes from speech, not from a label. First say the thought aloud as to a colleague on
+  a call, then shorten that sentence to the cell or heading. A cell shortened from a ready concept
+  name tends to carry the English concept with it. When the reader asks «что значит X», the
+  answer is usually the cell they needed.
+- Before turning a fix into a rule («не пиши X, пиши Y»), look up both forms in live speech: the
+  author's corpus if `author/` names one, and ordinary Russian texts on the web. If X lives
+  naturally in another context, narrow the rule to the context where it fails, or keep the fix
+  without a rule. A small corpus is a reference for how people say a thing; zero hits there is not
+  proof that a phrase is wrong.
 - Never let editing history leak into the text. No sentence argues against a version the reader
   never saw, justifies why something was added, or emphasises a correction. Test each sentence:
   would it read the same in a from-scratch draft? If not, rewrite it as a plain statement.

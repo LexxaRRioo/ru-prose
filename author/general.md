@@ -4,6 +4,12 @@ The author's own conventions, on top of SKILL.md and the medium file. They win o
 they conflict. Someone adopting the skill replaces the `author/` folder with their own
 conventions or deletes it.
 
+## Corpus of live speech
+
+`/Users/rzv/ru-de-corpus/` (private, local only): the author's free speech on calls and
+interviews, Russian DE Telegram channels and YouTube subtitles, about 330 thousand words. Use it
+as a reference: grep the concept and read how people say it. Never quote it in published text.
+
 ## Address form by project
 
 The DE system design course uses «ты» everywhere: video scripts, slides, handouts, program.
